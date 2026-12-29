@@ -3,6 +3,18 @@ A port of Baldi's Basics Classic for PS3.
 
 **The project is not released yet but it will come soon. Be patient!**
 
+# Developer status
+
+The project is going really great, the schoolhouse fully works, (although Meshs do not work...)
+
+<img width="1920" height="906" alt="image" src="https://github.com/user-attachments/assets/6891c7f6-6e4c-4cf6-9368-12b090f3b282" />
+
+<img width="1920" height="904" alt="image" src="https://github.com/user-attachments/assets/897a7c9f-beed-406f-aa82-8dd54ce727d6" />
+
+<img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/7c82beb0-57e8-44a8-aae0-f06517f477ff" />
+
+<img width="1920" height="907" alt="image" src="https://github.com/user-attachments/assets/b1987395-62f1-4de8-bb9b-00b06b8b5e6e" />
+
 ## **AI CODE WAS HEAVILY USED FOR THIS PROJECT!**
 
 This port is a difficult project, even with the help of AI, because it consists of porting Unity 2018.3.9f1 code back to Unity 5.4.0b3, with the PS3 target, which is simply difficult because alot of the new Unity engine are not implemented on 5.4.0b3.
