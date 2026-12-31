@@ -1,8 +1,6 @@
 # Baldi's Basics 1.4.3 Decompile for PS3
 A port of Baldi's Basics Classic for PS3.
 
-**The project is not released yet but it will come soon. Be patient!**
-
 # Developer status
 
 The project is going really great, the schoolhouse fully works, (although Meshs do not work...)
@@ -41,3 +39,9 @@ HEN, CFW.
 # Will this still recieve updates?
 
 Yes, I'm still actively working on this nonstop.
+
+# Credits
+
+@mystman12 (Micah McGonignal) for the original game
+
+PSPLeafFox for the 1.4.8 decompilation https://pspleaffox.itch.io/baldi-open-source-classic-party
