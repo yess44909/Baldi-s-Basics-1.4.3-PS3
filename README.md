@@ -21,6 +21,9 @@ Note that **not everything works**, there are quite alot of UI bugs, and stuff w
 
 A clever way of porting the code was porting TextureMeshPro UIs to text that works fine with 5.4.0b3.
 
+12/31/2026 9:24PM EST
+This project takes forever, trying to get it running on retail PS3s is really difficult. Please wait!
+
 # Why did I make this
 
 For fun. I've never saw Baldi's Basics run on PlayStation 3, except AcidGunner's attempts, where they still remain incomplete to today.
