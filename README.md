@@ -24,6 +24,7 @@ A clever way of porting the code was porting TextureMeshPro UIs to text that wor
 12/31/2026 9:24PM EST
 This project takes forever, trying to get it running on retail PS3s is really difficult. Please wait!
 
+Considering the PS3's limited 256MB XDR DRAM and 256MB GDDR3, the textures will be compressed so it does not crash on any Retail (CEX) PS3
 # Why did I make this
 
 For fun. I've never saw Baldi's Basics run on PlayStation 3, except AcidGunner's attempts, where they still remain incomplete to today.
