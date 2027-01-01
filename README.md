@@ -42,7 +42,7 @@ HEN, CFW.
 
 # Will this still recieve updates?
 
-Yes, I'm still actively working on this nonstop.
+Yes, I'm still actively working on this nonstop. I don't much show that much progress but what I could say is that it is really going great.
 
 # Credits
 
